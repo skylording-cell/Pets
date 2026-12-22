@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d18">
+<title>Obsession — интерактивная карточка</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient ambient-pink"></div><div class="ambient ambient-blue"></div>
+<main class="shell">
+  <header class="topbar"><div class="brand"><span class="brand-dot"></span> TWO SIDES <span class="brand-line"></span> INTERACTIVE CARD</div><div class="live"><i></i> LIVE STATE</div></header>
+  <section class="intro">
+    <div class="eyebrow">A LITTLE UNIVERSE FOR TWO</div>
+    <h1>Obsession<span>.</span></h1>
+    <p>Два человека. Четыре шкалы. Бесконечно разные состояния.</p>
+  </section>
+  <section class="card" id="mainCard">
+    <div class="card-glow"></div>
+    <div class="card-head"><span class="tiny-label">CONNECTION STATUS / 001</span><span class="heart-mark">✳</span></div>
+    <div class="scene" id="scene">
+      <div class="scene-noise"></div><div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <div class="character girl">
+        <div class="photo-frame"><img src="assets/girl-1.jpg" alt="Девушка"></div>
+        <div class="character-shade"></div><div class="character-name">HER</div><div class="character-state" id="girlState">нейтрально</div>
+      </div>
+      <div class="scene-divider"><span>✦</span></div>
+      <div class="character boy">
+        <div class="photo-frame"><img src="assets/boy.jpg" alt="Парень из второго видео"></div>
+        <div class="character-shade"></div><div class="character-name">HIM</div><div class="character-state" id="boyState">нейтрально</div>
+      </div>
+      <div class="scene-caption" id="sceneCaption">SOMEWHERE BETWEEN US</div>
+    </div>
+    <div class="card-foot"><span>HER SIDE</span><span class="status-center" id="statusText">NEUTRAL / 50%</span><span>HIS SIDE</span></div>
+  </section>
+  <section class="controls">
+    <div class="controls-heading"><div><div class="eyebrow">TUNE THE DYNAMIC</div><h2>Настрой состояние</h2></div><button id="reset" class="reset">Сбросить ↺</button></div>
+    <div class="control-grid">
+      <label class="control"><div class="control-title"><span>Её чувства</span><b id="v1">50%</b></div><div class="range-labels"><span>холодно</span><span>тепло</span></div><input id="her" type="range" min="0" max="100" value="50"><div class="range-track"></div></label>
+      <label class="control"><div class="control-title"><span>Его чувства</span><b id="v2">50%</b></div><div class="range-labels"><span>отстранённо</span><span>сильно</span></div><input id="him" type="range" min="0" max="100" value="50"><div class="range-track"></div></label>
+      <label class="control"><div class="control-title"><span>Близость</span><b id="v3">50%</b></div><div class="range-labels"><span>дистанция</span><span>доверие</span></div><input id="close" type="range" min="0" max="100" value="50"><div class="range-track"></div></label>
+      <label class="control"><div class="control-title"><span>Хаос</span><b id="v4">25%</b></div><div class="range-labels"><span>спокойствие</span><span>хаос</span></div><input id="chaos" type="range" min="0" max="100" value="25"><div class="range-track"></div></label>
+    </div>
+  </section>
+  <footer><span>OBSESSION / PERSONAL EDITION</span><span>MOVE THE DOTS. CHANGE THE STORY.</span></footer>
+</main>
+<script src="script.js"></script>
+</body></html>
